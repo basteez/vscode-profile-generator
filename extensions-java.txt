@@ -1,0 +1,13 @@
+redhat.java
+vscjava.vscode-java-pack
+vscjava.vscode-java-dependency
+vscjava.vscode-java-test
+vscjava.vscode-lombok
+vscjava.vscode-maven
+vscjava.vscode-gradle
+vscjava.vscode-spring-boot-dashboard
+vscjava.vscode-spring-initializr
+vmware.vscode-spring-boot
+vmware.vscode-boot-dev-pack
+vscjava.migrate-java-to-azure
+vscjava.vscode-java-upgrade

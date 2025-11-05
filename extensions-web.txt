@@ -1,0 +1,8 @@
+bradlc.vscode-tailwindcss
+leizongmin.node-module-intellisense
+samplavigne.p5-vscode
+swellaby.node-pack
+ritwickdey.liveserver
+ms-vscode.live-server
+xabikos.javascriptsnippets
+webrender.synthwave-x-fluoromachine

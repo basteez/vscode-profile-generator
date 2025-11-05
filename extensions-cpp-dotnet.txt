@@ -1,0 +1,8 @@
+ms-dotnettools.csdevkit
+ms-dotnettools.csharp
+ms-vscode.cpptools
+ms-vscode.cpptools-extension-pack
+ms-vscode.cpptools-themes
+ms-vscode.cmake-tools
+ms-dotnettools.vscode-dotnet-runtime
+r88.monogame
